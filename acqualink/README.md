@@ -47,4 +47,8 @@ de rodar um script. Todos os scripts aceitam `--help`.
 > **Atenção:** os scripts de calibração e de mudança de endereço gravam no
 > equipamento. Confira o endereço antes de rodar.
 
+## Onde comprar
+
+Na [loja Acquanativa](https://loja-acquanativa.com.br/): [Controladores e dataloggers AcquaLink](https://loja-acquanativa.com.br/categoria-produto/controladores-dataloggers/).
+
 Suporte: suporte@acquanativa.com.br

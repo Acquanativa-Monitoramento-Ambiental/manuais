@@ -49,4 +49,8 @@ python3 acqua_i2c.py --endereco 96            # terminal interativo
 
 O exemplo mínimo em Arduino (ler um módulo) está na seção 3 de cada manual.
 
+## Onde comprar
+
+Na [loja Acquanativa](https://loja-acquanativa.com.br/): [Kits AcquaKit](https://loja-acquanativa.com.br/categoria-produto/kits/).
+
 Suporte: suporte@acquanativa.com.br

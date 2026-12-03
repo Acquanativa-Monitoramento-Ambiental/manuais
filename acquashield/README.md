@@ -12,4 +12,8 @@ Shields para Arduino (kits AcquaKit) com display OLED e comunicação UART.
 - [AcquaShield ORP (Rev. 00)](AcquaShield-ORP.pdf) — 4 páginas
 - [AcquaShield pH (Rev. 00)](AcquaShield-pH.pdf) — 6 páginas
 
+## Onde comprar
+
+Na [loja Acquanativa](https://loja-acquanativa.com.br/): [Shields AcquaShield](https://loja-acquanativa.com.br/categoria-produto/interfaces/).
+
 Suporte: suporte@acquanativa.com.br

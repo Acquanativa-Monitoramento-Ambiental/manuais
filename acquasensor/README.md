@@ -74,4 +74,8 @@ de rodar um script. Todos os scripts aceitam `--help`.
 > **Atenção:** os scripts de calibração e de mudança de endereço gravam no
 > equipamento. Confira o endereço antes de rodar.
 
+## Onde comprar
+
+Na [loja Acquanativa](https://loja-acquanativa.com.br/): [Sondas AcquaSensor](https://loja-acquanativa.com.br/categoria-produto/sondas/), [Conversor USB–RS485](https://loja-acquanativa.com.br/produto/consumivel-usb-rs485/), [Soluções de calibração](https://loja-acquanativa.com.br/categoria-produto/consumiveis/).
+
 Suporte: suporte@acquanativa.com.br

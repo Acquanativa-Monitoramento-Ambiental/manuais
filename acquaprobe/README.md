@@ -45,4 +45,8 @@ de rodar um script. Todos os scripts aceitam `--help`.
 > **Atenção:** os scripts de calibração e de mudança de endereço gravam no
 > equipamento. Confira o endereço antes de rodar.
 
+## Onde comprar
+
+Na [loja Acquanativa](https://loja-acquanativa.com.br/): [Sondas multiparâmetros AcquaProbe](https://loja-acquanativa.com.br/categoria-produto/sonda-multiparametros/).
+
 Suporte: suporte@acquanativa.com.br
